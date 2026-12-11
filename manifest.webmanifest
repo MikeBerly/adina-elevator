@@ -1,0 +1,10 @@
+{
+  "name": "Adina's Elevator",
+  "short_name": "Elevator",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ff9ad2",
+  "theme_color": "#ff9ad2",
+  "icons": [{ "src": "icon.png", "sizes": "180x180", "type": "image/png" }]
+}
